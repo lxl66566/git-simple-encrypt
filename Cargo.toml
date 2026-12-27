@@ -43,7 +43,7 @@ log                   = "0.4"
 parking_lot           = "0.13"
 path-absolutize       = "4"
 pathdiff              = "0.2"
-pretty_env_logger     = { version = "0.5", optional = true }
+pretty_env_logger     = { version = "0.6", optional = true }
 rand                  = "0.10"
 rayon                 = { version = "1", optional = true }
 rkyv                  = "0.8"
@@ -52,9 +52,9 @@ tempfile              = "3.26.0"
 thiserror             = "2"
 # Parallel backend, cfg-selected in src/utils/parallel.rs; enabled via the
 # default `youpipe-backend` feature.
-youpipe               = { version = "0.10", default-features = false, optional = true }
+youpipe               = { version = "0.11", default-features = false, optional = true }
 zeroize               = "1.9"
-zstdx                 = "0.7"
+zstdx                 = "0.9"
 
 [dev-dependencies]
 anyhow  = "1.0"
