@@ -1598,9 +1598,9 @@ checksum = "cfe53a6657fd280eaa890a3bc59152892ffa3e30101319d168b781ed6529b049"
 
 [[package]]
 name = "youpipe"
-version = "0.11.0"
+version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f6a106e367cfa962b5d6c7e84ba5f07a92f699479bf5e244dc6cf3baf15f339c"
+checksum = "063b41d66623b2e6f3afbc7a6c94df50c150dd2c06b2c5194a3f7b5ec2ac6a90"
 dependencies = [
  "futures-util",
  "loom",
@@ -1622,9 +1622,9 @@ dependencies = [
 
 [[package]]
 name = "youpipe-crossfire"
-version = "0.11.0"
+version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "34008f4f66bc99e27ca719e5728a6677857d7495e34cd13638703fde14bcd286"
+checksum = "4ff75007091b03b5f5b8f11062e206e12894f258f07470a61485fe25bf87eab8"
 dependencies = [
  "crossbeam-utils",
  "futures-core",
@@ -1645,9 +1645,9 @@ dependencies = [
 
 [[package]]
 name = "youpipe-sys"
-version = "0.11.0"
+version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e9a4e86909e9fca6331e208c59cafcf1502b334537743dd0d7567b0bc2f0d575"
+checksum = "01f0e4a183bca3f016a3ccc5b9d0e05a8bf83ec63095188cd6cef8dd02c02a92"
 dependencies = [
  "libc",
  "loom",
